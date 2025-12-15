@@ -1,0 +1,115 @@
+:root{
+     --bg-1: #FFF7ED;
+     --accent: #D97706; /* goldenrod-ish */
+     --muted: #6B7280;
+}
+
+html {
+     scroll-behavior: smooth;
+     box-sizing: border-box;
+}
+*, *:before, *:after { box-sizing: inherit; }
+
+body{
+     margin: 0;
+     font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+     background: linear-gradient(180deg, var(--bg-1) 0%, #FFFDF7 100%);
+     color: #111827;
+     -webkit-font-smoothing:antialiased;
+     -moz-osx-font-smoothing:grayscale;
+}
+
+.nav {
+     padding: 12px 24px;
+     position: sticky;
+     top: 0;
+     background: rgba(255,255,255,0.6);
+     backdrop-filter: blur(6px);
+}
+.nav ul{
+     list-style: none;
+     display: flex;
+     gap: 1.25rem;
+     margin: 0;
+     padding: 0;
+     align-items: center;
+}
+.nav li{
+     background-color: whitesmoke;
+     padding: 6px 10px;
+     border-radius: 16px;
+}
+.nav a{
+     color: black;
+     text-decoration: none;
+     transition: color 160ms ease, transform 160ms ease;
+}
+.nav a:hover{
+     color: var(--accent);
+     transform: translateY(-2px);
+}
+.header{
+     padding: 8px 18px;
+}
+.h1 {
+     padding: 10px 0 10px 35px;
+     color: var(--accent);
+     margin: 0;
+}
+
+img{ max-width:100%; height:auto; display:block; }
+
+/* Card layout */
+.card{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 28px 16px;
+}
+
+.card .cards{
+     width: min(540px, 92%);
+     background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));
+     border-radius: 14px;
+     padding: 20px 22px;
+     text-align: center;
+     box-shadow: 0 10px 30px rgba(17,24,39,0.12);
+     transition: transform 260ms cubic-bezier(.2,.9,.3,1), box-shadow 260ms;
+     border: 1px solid rgba(15,23,42,0.04);
+     color: #0f172a;
+}
+
+.card .cards:hover{
+     transform: translateY(-8px);
+     box-shadow: 0 18px 40px rgba(2,6,23,0.18);
+}
+
+.cardimg{ margin-bottom: 12px; }
+
+.cardimg img{
+     width: 100%;
+     max-width: 420px;
+     height: 180px;
+     object-fit: cover;
+     border-radius: 12px;
+     box-shadow: 0 6px 18px rgba(2,6,23,0.08);
+}
+
+.card .cards h2{
+     margin: 10px 0 6px;
+     font-size: 1.35rem;
+     letter-spacing: 0.2px;
+}
+
+.card .cards p{
+     margin: 0;
+     color: var(--muted);
+     line-height: 1.55;
+}
+
+/* Responsive tweaks */
+@media (min-width: 880px){
+     body{ padding: 18px 36px; }
+     .card{ padding: 36px 18px; }
+}
+
